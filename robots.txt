@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://webvorra.vercel.app/sitemap.xml
